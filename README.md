@@ -1,4 +1,6 @@
-# Location Diary
+# Rihla
+
+*Every Happy Stop on Your Journey, Remembered Each Day* (formerly "Location Diary")
 
 Private personal movement diary: an Android app records where you go during your chosen hours;
 a web page shows the Configuration, Report and Co-ordinator tabs.
